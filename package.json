@@ -2,9 +2,10 @@
   "name": "node-starter",
   "version": "0.0.0",
   "scripts": {
-    "dev": "node index.js",
+    "dev": "node init && node index.js",
     "test": "jest --verbose",
-    "test:watch": "jest --watch"
+    "test:watch": "jest --watch",
+    "preinstall": "node dist/setup.js"
   },
   "dependencies": {
     "prompt-sync": "^4.2.0"
